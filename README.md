@@ -111,12 +111,12 @@ pytest tests/
 
 The API is deployed to Google Cloud Run.
 
-**Deployed URL:** `YOUR_CLOUD_RUN_URL_HERE`
+**Deployed URL:** `https://mtcars-fastapi-1010508609944.us-central1.run.app`
 
 Example request against the deployed service:
 
 ```bash
-curl -X POST YOUR_CLOUD_RUN_URL_HERE/predict \
+curl -X POST https://mtcars-fastapi-1010508609944.us-central1.run.app/predict \
   -H "Content-Type: application/json" \
   -d '{"wt": 2.62, "hp": 110}'
 ```
